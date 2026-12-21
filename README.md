@@ -2,36 +2,40 @@
 
 [![Update proxies](https://github.com/ricotriwahyu/Proxy-Auto/actions/workflows/update.yml/badge.svg)](https://github.com/ricotriwahyu/Proxy-Auto/actions/workflows/update.yml)
 
-GitHub Actions menggabungkan daftar dari 12 repositori publik **setiap jam pada menit ke-17**. Hasil terbaru disimpan di cabang `main`. Jadwal bisa terlambat saat antrean GitHub padat. Komputer lokal tidak perlu menyala.
+GitHub Actions collects proxy lists from 12 public repositories **at 17 minutes past every hour** and saves the results to `main`. The workflow runs on GitHub even when your computer is off. Runs may start late when GitHub is busy.
 
-## Unduh hasil
+## Downloads
 
-| File | Isi |
+| File | Contents |
 | --- | --- |
-| [live.txt](proxies/live.txt) | `protokol://IP:port` dengan waktu cek dari penyedia maksimal 60 menit sebelum proses dijalankan. |
-| [HTTP](proxies/http.txt) · [HTTPS](proxies/https.txt) · [SOCKS4](proxies/socks4.txt) · [SOCKS5](proxies/socks5.txt) | Isi `live.txt` per protokol dalam format `IP:port`. File kosong berarti tidak ada entri yang memenuhi syarat. |
-| [checks.csv](proxies/checks.csv) | Waktu cek individual dalam UTC dan sumber setiap entri live. |
-| [recent.txt](proxies/recent.txt) | Tambahan dari penyedia yang menyatakan melakukan validasi dan menerbitkan commit dalam 60 menit terakhir. Waktu commit bukan waktu cek individual. |
-| [stats.json](proxies/stats.json) | Waktu pembuatan, jumlah unik, waktu publikasi bila tersedia, dan kegagalan per sumber. |
-| [Actions](https://github.com/ricotriwahyu/Proxy-Auto/actions/workflows/update.yml) | Buka proses sukses terbaru, lalu unduh **Artifacts / proxies**. ZIP berisi semua hasil, termasuk `downloads/all.txt` untuk seluruh kandidat. Disimpan 3 hari. |
+| [live.txt](proxies/live.txt) | Proxies the provider checked within 60 minutes of collection, in `protocol://IP:port` format. |
+| [HTTP](proxies/http.txt) · [HTTPS](proxies/https.txt) · [SOCKS4](proxies/socks4.txt) · [SOCKS5](proxies/socks5.txt) | Entries from `live.txt` grouped by protocol, in `IP:port` format. An empty file means no entries qualified. |
+| [checks.csv](proxies/checks.csv) | The source and UTC check time for each live proxy. |
+| [recent.txt](proxies/recent.txt) | Additional entries from providers that report validating their lists and published a commit in the last 60 minutes. The commit time does not tell you when each proxy was checked. |
+| [stats.json](proxies/stats.json) | Collection time, unique counts, source errors, and publication times where available. |
+| [Actions](https://github.com/ricotriwahyu/Proxy-Auto/actions/workflows/update.yml) | Open the latest successful run and download **proxies** under **Artifacts**. The ZIP includes all results, plus `downloads/all.txt` with every candidate. GitHub keeps it for three days. |
 
-**Arti live:** ProxyScrape melaporkan `last_checked` untuk setiap alamat. Proyek ini membaca data tersebut tanpa menghubungi alamat proxy secara langsung. Kondisi bisa berubah setelah pengecekan. Bandingkan `checked_at` dengan waktu sekarang jika perlu batas umur ketat. HTTP yang mendukung CONNECT tetap berlabel HTTP, bukan HTTPS ke server proxy.
+## What “live” means
 
-Jika tidak ada hasil cek individual yang cukup baru, proses gagal dan mempertahankan hasil sebelumnya. Lihat `generated_at` di `stats.json` untuk mengetahui umur hasil terakhir. Jika satu file sumber gagal, file lain tetap diproses. Entri dengan kredensial, alamat IPv4 nonpublik, protokol tidak dikenal, atau port tidak valid diabaikan. Duplikat dihitung berdasarkan protokol, IP, dan port.
+Proxy-Auto uses ProxyScrape’s `last_checked` timestamp for each address. It does not connect to proxies directly. Availability can change after a check. For a strict freshness limit, compare `checked_at` in `checks.csv` with the current UTC time.
 
-## Sumber
+If no individual checks meet the freshness limit, the workflow fails and keeps the previous results. Check `generated_at` in `stats.json` to see when the last successful update ran.
 
-- Waktu cek individual: [ProxyScrape](https://github.com/ProxyScrape/free-proxy-list).
-- Daftar tervalidasi menurut penyedia, dengan waktu publikasi: [monosans](https://github.com/monosans/proxy-list), [IPLocate](https://github.com/iplocate/free-proxy-list), [Proxifly](https://github.com/proxifly/free-proxy-list), [OpenProxyList](https://github.com/roosterkid/openproxylist), [vakhov](https://github.com/vakhov/fresh-proxy-list).
-- Kandidat tambahan: [TheSpeedX](https://github.com/TheSpeedX/PROXY-List), [ALIILAPRO](https://github.com/ALIILAPRO/Proxy), [mmpx12](https://github.com/mmpx12/proxy-list), [hookzof](https://github.com/hookzof/socks5_list), [hideip.me](https://github.com/zloi-user/hideip.me), [sunny9577](https://github.com/sunny9577/proxy-scraper).
+The collector skips unavailable files and rejects entries with credentials, nonpublic IPv4 addresses, unknown protocols, or invalid ports. It removes duplicates by protocol, IP address, and port. HTTP proxies that support CONNECT remain labeled HTTP because the connection to the proxy itself uses HTTP.
 
-## Jalankan manual
+## Sources
 
-Di GitHub, pilih **Actions / Update proxies / Run workflow** pada `main`. Untuk menjalankan secara lokal, gunakan Python 3.11+ tanpa paket tambahan:
+- **Individual check times:** [ProxyScrape](https://github.com/ProxyScrape/free-proxy-list).
+- **Provider-validated lists with publication times:** [monosans](https://github.com/monosans/proxy-list), [IPLocate](https://github.com/iplocate/free-proxy-list), [Proxifly](https://github.com/proxifly/free-proxy-list), [OpenProxyList](https://github.com/roosterkid/openproxylist), [vakhov](https://github.com/vakhov/fresh-proxy-list).
+- **Additional candidates:** [TheSpeedX](https://github.com/TheSpeedX/PROXY-List), [ALIILAPRO](https://github.com/ALIILAPRO/Proxy), [mmpx12](https://github.com/mmpx12/proxy-list), [hookzof](https://github.com/hookzof/socks5_list), [hideip.me](https://github.com/zloi-user/hideip.me), [sunny9577](https://github.com/sunny9577/proxy-scraper).
+
+## Run manually
+
+On GitHub, open **Actions / Update proxies / Run workflow** and select `main`. To run locally, use Python 3.11 or later. No additional packages are required.
 
 ```sh
 python -m unittest -v
 python collect.py
 ```
 
-Daftar sumber dan batas umur ada di `SOURCES` dan `MAX_AGE` dalam [collect.py](collect.py). Jadwal ada di [update.yml](.github/workflows/update.yml).
+Edit `SOURCES` and `MAX_AGE` in [collect.py](collect.py) to change the source list and freshness limit. Edit [update.yml](.github/workflows/update.yml) to change the schedule.
