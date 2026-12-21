@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-12-21T12:40:07Z",
+  "generated_at": "2026-12-21T12:48:52Z",
   "max_age_seconds": 3600,
-  "all": 26074,
-  "recent_only": 6193,
-  "live": 1365,
+  "all": 30822,
+  "recent_only": 10553,
+  "live": 1067,
+  "corroborated": 387,
   "live_by_protocol": {
-    "http": 511,
+    "http": 395,
     "https": 0,
-    "socks4": 217,
-    "socks5": 637
+    "socks4": 211,
+    "socks5": 461
   },
   "sources": {
     "proxyscrape/free-proxy-list": {
-      "count": 1365,
+      "count": 1067,
       "errors": []
     },
     "monosans/proxy-list": {
@@ -21,9 +22,9 @@
       "published_at": "2026-12-21T12:33:52Z"
     },
     "iplocate/free-proxy-list": {
-      "count": 4857,
+      "count": 9308,
       "errors": [],
-      "published_at": "2026-12-21T11:43:08Z"
+      "published_at": "2026-12-21T12:45:00Z"
     },
     "proxifly/free-proxy-list": {
       "count": 13424,
@@ -57,7 +58,7 @@
       "errors": []
     },
     "zloi-user/hideip.me": {
-      "count": 2831,
+      "count": 3895,
       "errors": []
     },
     "sunny9577/proxy-scraper": {
