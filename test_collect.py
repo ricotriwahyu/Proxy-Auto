@@ -30,7 +30,18 @@ class ProxyTests(unittest.TestCase):
         self.assertEqual(len(candidates), 6)
         self.assertEqual(live, {'http://8.8.8.8:80': (9900, 'checked'),
                                 'socks5://8.8.8.8:80': (6400, 'checked')})
-        self.assertEqual(recent, {'http://8.8.8.8:82'})
+        self.assertEqual(recent, {'http://8.8.8.8:80', 'http://8.8.8.8:82'})
+
+    def test_corroboration_requires_fresh_publication_and_matching_protocol(self):
+        http, socks = 'http://8.8.8.8:80', 'socks5://8.8.8.8:80'
+        other = 'http://8.8.8.8:81'
+        with TemporaryDirectory() as tmp, patch('builtins.print'):
+            root = Path(tmp)
+            publish([('checks', None, [(http, 9900), (socks, 9900)], []),
+                     ('fresh', 9900, [(http, None), (other, None)], []),
+                     ('stale', 1000, [(socks, None)], [])], 10000, root)
+            self.assertEqual((root / 'proxies/corroborated.txt').read_text(), http + '\n')
+            self.assertEqual((root / 'proxies/recent.txt').read_text(), other + '\n')
 
     def test_missing_feed_does_not_imply_recent_check(self):
         with patch('collect.fetch', side_effect=[TimeoutError(), 'http://8.8.8.8:80']):

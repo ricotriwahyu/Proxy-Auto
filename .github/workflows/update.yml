@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['collect.py', 'test_collect.py', '.github/workflows/update.yml']
+    paths: ['*.py', '.github/workflows/update.yml']
 
 permissions:
   contents: write
@@ -28,6 +28,11 @@ jobs:
         with:
           python-version: '3.13'
       - run: python -m unittest -v
+      - name: Check configured proxy
+        continue-on-error: true
+        env:
+          PROXY_TO_CHECK: ${{ secrets.PROXY_TO_CHECK }}
+        run: python check_proxy.py
       - run: python collect.py
       - name: Publish snapshot
         run: |

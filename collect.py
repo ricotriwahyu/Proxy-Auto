@@ -143,7 +143,7 @@ def aggregate(results, now):
                 live[proxy] = (checked, repo)
     if not live:
         raise ValueError('No fresh individual checks. Previous snapshot retained.')
-    return candidates, recent - live.keys(), live, sources
+    return candidates, recent, live, sources
 
 
 def write_list(path, items):
@@ -157,7 +157,9 @@ def publish(results, now, root=Path('.')):
     out.mkdir(exist_ok=True)
     downloads.mkdir(exist_ok=True)
     write_list(downloads / 'all.txt', candidates)
-    write_list(out / 'recent.txt', recent)
+    corroborated = recent.intersection(live)
+    write_list(out / 'corroborated.txt', corroborated)
+    write_list(out / 'recent.txt', recent.difference(live))
     write_list(out / 'live.txt', live)
     counts = {}
     for protocol in PROTOCOLS:
@@ -172,7 +174,8 @@ def publish(results, now, root=Path('.')):
             writer.writerow([proxy, utc(ts), repo])
     report = {
         'generated_at': utc(now), 'max_age_seconds': MAX_AGE,
-        'all': len(candidates), 'recent_only': len(recent), 'live': len(live),
+        'all': len(candidates), 'recent_only': len(recent) - len(corroborated),
+        'live': len(live), 'corroborated': len(corroborated),
         'live_by_protocol': counts, 'sources': sources,
     }
     summary = json.dumps(report, indent=2, allow_nan=False)
