@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-23T00:31:40Z",
+  "generated_at": "2026-12-23T07:18:50Z",
   "max_age_seconds": 3600,
-  "all": 29443,
-  "recent_only": 6701,
-  "live": 2212,
-  "corroborated": 673,
+  "all": 29250,
+  "recent_only": 18739,
+  "live": 1849,
+  "corroborated": 1155,
   "live_by_protocol": {
-    "http": 1372,
+    "http": 717,
     "https": 0,
-    "socks4": 248,
-    "socks5": 592
+    "socks4": 210,
+    "socks5": 922
   },
   "sources": {
     "proxyscrape/free-proxy-list": {
-      "count": 2212,
+      "count": 1849,
       "errors": []
     },
     "monosans/proxy-list": {
-      "count": 2497,
+      "count": 1991,
       "errors": [],
-      "published_at": "2026-12-22T23:34:39Z"
+      "published_at": "2026-12-23T06:34:40Z"
     },
     "iplocate/free-proxy-list": {
-      "count": 4780,
+      "count": 6391,
       "errors": [],
-      "published_at": "2026-12-22T23:42:41Z"
+      "published_at": "2026-12-23T07:13:21Z"
     },
     "proxifly/free-proxy-list": {
-      "count": 14470,
+      "count": 13610,
       "errors": [],
-      "published_at": "2026-12-22T21:03:30Z"
+      "published_at": "2026-12-23T07:17:15Z"
     },
     "roosterkid/openproxylist": {
-      "count": 285,
+      "count": 209,
       "errors": [],
-      "published_at": "2026-12-23T00:01:11Z"
+      "published_at": "2026-12-23T07:00:45Z"
     },
     "vakhov/fresh-proxy-list": {
       "count": 716,
       "errors": [],
-      "published_at": "2026-12-22T23:01:23Z"
+      "published_at": "2026-12-23T03:16:46Z"
     },
     "TheSpeedX/PROXY-List": {
-      "count": 6190,
+      "count": 6056,
       "errors": []
     },
     "ALIILAPRO/Proxy": {
-      "count": 1861,
+      "count": 1306,
       "errors": []
     },
     "mmpx12/proxy-list": {
@@ -54,11 +54,11 @@
       "errors": []
     },
     "hookzof/socks5_list": {
-      "count": 7557,
+      "count": 7582,
       "errors": []
     },
     "zloi-user/hideip.me": {
-      "count": 7173,
+      "count": 6431,
       "errors": []
     },
     "sunny9577/proxy-scraper": {
