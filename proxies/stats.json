@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-24T10:29:33Z",
+  "generated_at": "2026-12-24T17:47:58Z",
   "max_age_seconds": 3600,
-  "all": 28122,
-  "recent_only": 6984,
-  "live": 1712,
-  "corroborated": 488,
+  "all": 31420,
+  "recent_only": 7496,
+  "live": 1691,
+  "corroborated": 487,
   "live_by_protocol": {
-    "http": 877,
+    "http": 985,
     "https": 0,
-    "socks4": 206,
-    "socks5": 629
+    "socks4": 221,
+    "socks5": 485
   },
   "sources": {
     "proxyscrape/free-proxy-list": {
-      "count": 1712,
+      "count": 1691,
       "errors": []
     },
     "monosans/proxy-list": {
-      "count": 2164,
+      "count": 2089,
       "errors": [],
-      "published_at": "2026-12-24T09:37:32Z"
+      "published_at": "2026-12-24T17:36:42Z"
     },
     "iplocate/free-proxy-list": {
-      "count": 5198,
+      "count": 5727,
       "errors": [],
-      "published_at": "2026-12-24T10:12:43Z"
+      "published_at": "2026-12-24T17:43:17Z"
     },
     "proxifly/free-proxy-list": {
-      "count": 15535,
+      "count": 14304,
       "errors": [],
-      "published_at": "2026-12-24T06:46:50Z"
+      "published_at": "2026-12-24T14:26:11Z"
     },
     "roosterkid/openproxylist": {
       "count": 306,
       "errors": [],
-      "published_at": "2026-12-24T10:00:49Z"
+      "published_at": "2026-12-24T17:00:30Z"
     },
     "vakhov/fresh-proxy-list": {
       "count": 716,
       "errors": [],
-      "published_at": "2026-12-24T09:18:46Z"
+      "published_at": "2026-12-24T16:38:31Z"
     },
     "TheSpeedX/PROXY-List": {
       "count": 5749,
       "errors": []
     },
     "ALIILAPRO/Proxy": {
-      "count": 1626,
+      "count": 1347,
       "errors": []
     },
     "mmpx12/proxy-list": {
@@ -54,15 +54,15 @@
       "errors": []
     },
     "hookzof/socks5_list": {
-      "count": 7682,
+      "count": 7686,
       "errors": []
     },
     "zloi-user/hideip.me": {
-      "count": 4778,
+      "count": 8938,
       "errors": []
     },
     "sunny9577/proxy-scraper": {
-      "count": 212,
+      "count": 556,
       "errors": []
     }
   }
