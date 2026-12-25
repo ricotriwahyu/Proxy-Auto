@@ -1,73 +1,68 @@
 {
-  "generated_at": "2026-12-25T03:11:04Z",
+  "generated_at": "2026-12-25T10:41:01Z",
   "max_age_seconds": 3600,
-  "all": 27394,
-  "recent_only": 6415,
-  "live": 1872,
+  "all": 31264,
+  "recent_only": 6996,
+  "live": 1861,
   "corroborated": 581,
   "live_by_protocol": {
-    "http": 1137,
+    "http": 1145,
     "https": 0,
-    "socks4": 255,
-    "socks5": 480
+    "socks4": 256,
+    "socks5": 460
   },
   "sources": {
     "proxyscrape/free-proxy-list": {
-      "count": 1872,
+      "count": 1861,
       "errors": []
     },
     "monosans/proxy-list": {
-      "count": 2246,
+      "count": 2326,
       "errors": [],
-      "published_at": "2026-12-25T02:35:10Z"
+      "published_at": "2026-12-25T10:35:40Z"
     },
     "iplocate/free-proxy-list": {
-      "count": 4613,
+      "count": 5158,
       "errors": [],
-      "published_at": "2026-12-25T02:43:40Z"
+      "published_at": "2026-12-25T10:14:24Z"
     },
     "proxifly/free-proxy-list": {
-      "count": 0,
-      "errors": [
-        "proxies/all/data.txt: HTTPError"
-      ],
-      "published_at": "2026-12-25T00:16:20Z"
+      "count": 14833,
+      "errors": [],
+      "published_at": "2026-12-25T06:11:43Z"
     },
     "roosterkid/openproxylist": {
-      "count": 303,
+      "count": 293,
       "errors": [],
-      "published_at": "2026-12-25T03:00:47Z"
+      "published_at": "2026-12-25T10:00:35Z"
     },
     "vakhov/fresh-proxy-list": {
-      "count": 171,
-      "errors": [
-        "http.txt: HTTPError",
-        "socks5.txt: HTTPError"
-      ],
-      "published_at": "2026-12-25T01:45:55Z"
+      "count": 716,
+      "errors": [],
+      "published_at": "2026-12-25T08:10:35Z"
     },
     "TheSpeedX/PROXY-List": {
-      "count": 7905,
+      "count": 6380,
       "errors": []
     },
     "ALIILAPRO/Proxy": {
-      "count": 1527,
+      "count": 1521,
       "errors": []
     },
     "mmpx12/proxy-list": {
-      "count": 1473,
+      "count": 1073,
       "errors": []
     },
     "hookzof/socks5_list": {
-      "count": 7716,
+      "count": 7739,
       "errors": []
     },
     "zloi-user/hideip.me": {
-      "count": 6165,
+      "count": 7800,
       "errors": []
     },
     "sunny9577/proxy-scraper": {
-      "count": 945,
+      "count": 740,
       "errors": []
     }
   }
