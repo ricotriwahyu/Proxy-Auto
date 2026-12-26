@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-26T10:08:39Z",
+  "generated_at": "2026-12-26T16:27:52Z",
   "max_age_seconds": 3600,
-  "all": 32182,
-  "recent_only": 8229,
-  "live": 1681,
-  "corroborated": 471,
+  "all": 30894,
+  "recent_only": 7002,
+  "live": 1603,
+  "corroborated": 415,
   "live_by_protocol": {
-    "http": 953,
+    "http": 955,
     "https": 0,
-    "socks4": 285,
-    "socks5": 443
+    "socks4": 218,
+    "socks5": 430
   },
   "sources": {
     "proxyscrape/free-proxy-list": {
-      "count": 1681,
+      "count": 1603,
       "errors": []
     },
     "monosans/proxy-list": {
-      "count": 2194,
+      "count": 1901,
       "errors": [],
-      "published_at": "2026-12-26T09:36:31Z"
+      "published_at": "2026-12-26T15:39:01Z"
     },
     "iplocate/free-proxy-list": {
-      "count": 6402,
+      "count": 5397,
       "errors": [],
-      "published_at": "2026-12-26T09:51:08Z"
+      "published_at": "2026-12-26T16:14:22Z"
     },
     "proxifly/free-proxy-list": {
-      "count": 15133,
+      "count": 14458,
       "errors": [],
-      "published_at": "2026-12-26T06:00:59Z"
+      "published_at": "2026-12-26T10:14:14Z"
     },
     "roosterkid/openproxylist": {
-      "count": 305,
+      "count": 298,
       "errors": [],
-      "published_at": "2026-12-26T10:00:29Z"
+      "published_at": "2026-12-26T16:00:35Z"
     },
     "vakhov/fresh-proxy-list": {
       "count": 716,
@@ -46,23 +46,23 @@
       "errors": []
     },
     "ALIILAPRO/Proxy": {
-      "count": 1316,
+      "count": 1089,
       "errors": []
     },
     "mmpx12/proxy-list": {
-      "count": 1073,
+      "count": 1473,
       "errors": []
     },
     "hookzof/socks5_list": {
-      "count": 7780,
+      "count": 7778,
       "errors": []
     },
     "zloi-user/hideip.me": {
-      "count": 8899,
+      "count": 9217,
       "errors": []
     },
     "sunny9577/proxy-scraper": {
-      "count": 434,
+      "count": 23,
       "errors": []
     }
   }
