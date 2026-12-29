@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-29T11:09:06Z",
+  "generated_at": "2026-12-29T18:53:39Z",
   "max_age_seconds": 3600,
-  "all": 36770,
-  "recent_only": 6463,
-  "live": 1143,
-  "corroborated": 302,
+  "all": 34723,
+  "recent_only": 7642,
+  "live": 1903,
+  "corroborated": 595,
   "live_by_protocol": {
-    "http": 559,
+    "http": 1297,
     "https": 0,
-    "socks4": 174,
-    "socks5": 410
+    "socks4": 265,
+    "socks5": 341
   },
   "sources": {
     "proxyscrape/free-proxy-list": {
-      "count": 1143,
+      "count": 1903,
       "errors": []
     },
     "monosans/proxy-list": {
-      "count": 1546,
+      "count": 2617,
       "errors": [],
-      "published_at": "2026-12-29T10:40:36Z"
+      "published_at": "2026-12-29T18:40:21Z"
     },
     "iplocate/free-proxy-list": {
-      "count": 5041,
+      "count": 5520,
       "errors": [],
-      "published_at": "2026-12-29T10:44:58Z"
+      "published_at": "2026-12-29T18:44:53Z"
     },
     "proxifly/free-proxy-list": {
-      "count": 13929,
+      "count": 14682,
       "errors": [],
-      "published_at": "2026-12-29T09:54:22Z"
+      "published_at": "2026-12-29T17:48:36Z"
     },
     "roosterkid/openproxylist": {
-      "count": 298,
+      "count": 303,
       "errors": [],
-      "published_at": "2026-12-29T11:01:37Z"
+      "published_at": "2026-12-29T18:00:44Z"
     },
     "vakhov/fresh-proxy-list": {
       "count": 716,
       "errors": [],
-      "published_at": "2026-12-29T04:11:39Z"
+      "published_at": "2026-12-29T12:46:47Z"
     },
     "TheSpeedX/PROXY-List": {
-      "count": 6532,
+      "count": 7499,
       "errors": []
     },
     "ALIILAPRO/Proxy": {
-      "count": 992,
+      "count": 1394,
       "errors": []
     },
     "mmpx12/proxy-list": {
-      "count": 1473,
+      "count": 1073,
       "errors": []
     },
     "hookzof/socks5_list": {
-      "count": 7883,
+      "count": 7898,
       "errors": []
     },
     "zloi-user/hideip.me": {
-      "count": 14719,
+      "count": 10667,
       "errors": []
     },
     "sunny9577/proxy-scraper": {
-      "count": 974,
+      "count": 961,
       "errors": []
     }
   }
